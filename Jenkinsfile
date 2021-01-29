@@ -30,7 +30,7 @@ pipeline {
     }
     post {
         always {
-            sh "docker rmi --force akelo/akelo/gw2-opti:${uuid} || :"
+            sh "docker rmi --force akelo/gw2-opti:${uuid} || :"
         }
     }
 }
